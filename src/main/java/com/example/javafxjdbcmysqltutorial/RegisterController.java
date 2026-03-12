@@ -11,6 +11,8 @@ import javafx.scene.control.Button;
 import javafx.scene.control.PasswordField;
 import javafx.scene.control.TextField;
 import javafx.stage.Window;
+import javafx.scene.image.Image;
+import javafx.scene.image.ImageView;
 
 public class RegisterController {
 
@@ -82,7 +84,14 @@ public class RegisterController {
         alert.setHeaderText(null);
         alert.setContentText(message);
         alert.initOwner(owner);
+
+        Image image = new Image("file:src/main/images.jfif");
+        ImageView imageView = new ImageView(image);
+        imageView.setFitWidth(320);
+        imageView.setFitHeight(320);
+        alert.setGraphic(imageView);
         alert.show();
+
     }
 }
 // Kayne ^^
